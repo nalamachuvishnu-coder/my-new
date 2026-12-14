@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # ✨ Vishnu Nalamachu | Portfolio
@@ -84,3 +85,6 @@ Based on the open-source [Portfolio template by Soumyajit4419](https://github.co
 ⭐ If you like this project, give it a star!
 
 </div>
+=======
+# my-new
+>>>>>>> a0d767d51db430fede8efd343192ca413ca19efa
